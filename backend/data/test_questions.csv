@@ -1,0 +1,11 @@
+question,ground_truth
+"¿Cuáles son las penalidades por incumplimiento contractual?","La respuesta debe identificar penalidades, montos o porcentajes, condiciones de aplicación y citar las páginas relevantes."
+"¿Qué plazo tiene el proveedor para entregar el servicio o producto?","La respuesta debe indicar el plazo contractual de entrega, fecha de inicio o hito que dispara el plazo y la fuente."
+"¿Quiénes son las partes involucradas en el contrato?","La respuesta debe nombrar a las partes firmantes o entidades involucradas y citar la página donde aparecen."
+"¿Existe una cláusula de rescisión anticipada?","La respuesta debe explicar si existe rescisión anticipada, sus condiciones y la cita exacta."
+"¿Qué obligaciones de confidencialidad se establecen?","La respuesta debe resumir las obligaciones de confidencialidad y citar las páginas relevantes."
+"¿Qué documento tiene el plazo de pago más corto?","La respuesta debe comparar los documentos disponibles y citar las páginas donde figuran los plazos."
+"¿Cuál es la fecha de vigencia del acuerdo?","La respuesta debe identificar fecha de inicio, vencimiento o vigencia del acuerdo con su fuente."
+"¿Qué condiciones aplican para renovar el contrato?","La respuesta debe describir renovación automática o manual, preavisos y páginas citadas."
+"¿Qué responsabilidades asume el cliente frente al proveedor?","La respuesta debe listar responsabilidades del cliente y citar las fuentes."
+"¿Qué sucede si una de las partes incumple parcialmente?","La respuesta debe explicar las consecuencias del incumplimiento parcial y citar la cláusula o página."

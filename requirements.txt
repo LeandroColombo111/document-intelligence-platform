@@ -1,0 +1,10 @@
+gradio==4.44.0
+llama-cpp-python==0.2.90
+sentence-transformers==3.0.1
+qdrant-client==1.11.0
+llama-index==0.10.68
+llama-index-core==0.10.68
+sqlalchemy==2.0.35
+rank-bm25==0.2.2
+ragas==0.1.21
+huggingface-hub==0.24.6

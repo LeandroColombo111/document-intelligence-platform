@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.vercel/
+frontend/node_modules/
+frontend/.next/
+
+# Datos y modelos que no deben subirse al repo
+*.pkl
+*.gguf
+/backend/data/pdfs/
+/backend/data/uploads/*
+!/backend/data/uploads/.gitkeep
+/backend/data/bm25/*
+!/backend/data/bm25/.gitkeep
+/ollama_models/
+/models/
+models/
+*.bin
+*.safetensors
+uploaded_pdfs/
+
+# Docker
+docker-volumes/
+
+# Base de datos local
+app.db
+qdrant_storage/
+postgres_data/
+ollama_data/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
